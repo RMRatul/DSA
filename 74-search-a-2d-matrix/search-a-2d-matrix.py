@@ -4,7 +4,7 @@ class Solution:
         n=len(matrix[0])
 
         right=0
-        left=(m*n)-1
+        left=m*n-1
 
         while right<=left:
             mid= (right+left) // 2
